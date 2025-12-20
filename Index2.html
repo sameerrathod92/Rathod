@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhukhadi Baras | Fast Food Delivery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .food-card:hover { transform: translateY(-10px); transition: 0.3s; }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-bold text-orange-600">BHUKHADI BARAS</div>
+                <div class="hidden md:flex space-x-8 font-semibold">
+                    <a href="#home" class="hover:text-orange-600">Home</a>
+                    <a href="#menu" class="hover:text-orange-600">Menu</a>
+                    <a href="#contact" class="hover:text-orange-600">Contact</a>
+                </div>
+                <a href="tel:8140074403" class="bg-orange-600 text-white px-5 py-2 rounded-full font-bold hover:bg-orange-700 transition">
+                    <i class="fas fa-phone"></i> Call Now
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-bg h-[500px] flex items-center justify-center text-center text-white px-4">
+        <div>
+            <h1 class="text-5xl md:text-6xl font-bold mb-4">Hungry? We Deliver!</h1>
+            <p class="text-xl mb-8">Delicious Fast Food from <span class="text-orange-400 font-bold">Bhukhadi Baras</span> to your doorstep.</p>
+            <a href="#menu" class="bg-orange-600 hover:bg-orange-700 text-white px-8 py-3 rounded-lg text-lg font-bold">View Menu</a>
+        </div>
+    </header>
+
+    <!-- Features -->
+    <section class="py-12 bg-white">
+        <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div>
+                <i class="fas fa-bolt text-4xl text-orange-500 mb-4"></i>
+                <h3 class="text-xl font-bold">Fast Delivery</h3>
+                <p class="text-gray-600">Hot food delivered in 30 minutes.</p>
+            </div>
+            <div>
+                <i class="fas fa-hamburger text-4xl text-orange-500 mb-4"></i>
+                <h3 class="text-xl font-bold">Best Quality</h3>
+                <p class="text-gray-600">Fresh ingredients every single day.</p>
+            </div>
+            <div>
+                <i class="fas fa-wallet text-4xl text-orange-500 mb-4"></i>
+                <h3 class="text-xl font-bold">Easy Payment</h3>
+                <p class="text-gray-600">Cash on delivery or Online pay.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-16 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-12">Our Popular Menu</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Item 1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md food-card">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger" class="w-full h-48 object-cover">
+                    <div class="p-6 text-left">
+                        <h3 class="text-xl font-bold">Maharaja Veg Burger</h3>
+                        <p class="text-gray-500 mb-4">Double patty with extra cheese and veggies.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-orange-600 font-bold text-xl">₹99</span>
+                            <button onclick="orderNow('Maharaja Burger')" class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700">Order via WhatsApp</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md food-card">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Pizza" class="w-full h-48 object-cover">
+                    <div class="p-6 text-left">
+                        <h3 class="text-xl font-bold">Cheese Burst Pizza</h3>
+                        <p class="text-gray-500 mb-4">Loaded with Mozzarella and fresh toppings.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-orange-600 font-bold text-xl">₹199</span>
+                            <button onclick="orderNow('Cheese Burst Pizza')" class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700">Order via WhatsApp</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md food-card">
+                    <img src="https://images.unsplash.com/photo-1573821663912-569905455b1c?w=500" alt="Fries" class="w-full h-48 object-cover">
+                    <div class="p-6 text-left">
+                        <h3 class="text-xl font-bold">Peri Peri Fries</h3>
+                        <p class="text-gray-500 mb-4">Spicy and crispy French fries.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-orange-600 font-bold text-xl">₹79</span>
+                            <button onclick="orderNow('Peri Peri Fries')" class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700">Order via WhatsApp</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-8">Get In Touch</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-orange-50 p-8 rounded-lg text-left">
+                    <h3 class="text-2xl font-bold mb-4">Contact Info</h3>
+                    <p class="mb-4 text-lg"><i class="fas fa-phone text-orange-600 mr-2"></i> <strong>Phone:</strong> 8140074403</p>
+                    <p class="mb-4 text-lg"><i class="fas fa-envelope text-orange-600 mr-2"></i> <strong>Email:</strong> sameerrathod1410@gmail.com</p>
+                    <p class="text-lg"><i class="fas fa-map-marker-alt text-orange-600 mr-2"></i> Open 10 AM to 11 PM</p>
+                </div>
+                <div class="text-left">
+                    <p class="text-gray-600 mb-4">Want to place a bulk order? Send us an email or call us directly. We are happy to serve you!</p>
+                    <a href="mailto:sameerrathod1410@gmail.com" class="inline-block bg-black text-white px-8 py-3 rounded hover:bg-gray-800">Email Us Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 text-center">
+        <p class="mb-2">© 2024 Bhukhadi Baras - All Rights Reserved.</p>
+        <p class="text-gray-500">Fast Food Delivery Service</p>
+    </footer>
+
+    <script>
+        function orderNow(itemName) {
+            const phoneNumber = "918140074403"; // Added country code 91
+            const message = `Hello Bhukhadi Baras! I want to order: ${itemName}. Please confirm.`;
+            window.open(`https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`, '_blank');
+        }
+    </script>
+</body>
+</html>
